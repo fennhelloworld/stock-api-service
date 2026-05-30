@@ -1,0 +1,8 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+mootdx>=0.11.0
+pandas>=2.0.0
+numpy>=1.24.0
+pydantic>=2.0.0
+python-dateutil>=2.8.0
+slowapi==0.1.9
